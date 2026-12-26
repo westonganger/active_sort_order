@@ -6,10 +6,6 @@ gem "rake"
 gem "minitest", "~> 5.0"
 gem 'minitest-reporters'
 
-if RUBY_VERSION.to_f >= 2.4
-  gem 'warning'
-end
-
 def get_env(name)
   (ENV[name] && !ENV[name].empty?) ? ENV[name] : nil
 end
